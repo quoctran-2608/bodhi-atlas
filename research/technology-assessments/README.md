@@ -2,9 +2,9 @@
 
 > **Mục đích:** Giúp người đọc hiểu nhanh **mỗi công nghệ/repository là gì, giải quyết phần nào của BodhiAtlas, giới hạn đáng kiểm tra ở đâu** và tìm đúng báo cáo để đọc sâu. Đây là tài liệu dẫn đường phục vụ lựa chọn kiến trúc, **không phải bảng xếp hạng hoặc quyết định chọn stack**.
 >
-> **Ngày cập nhật:** 25/11/2026 (Asia/Ho_Chi_Minh) · **61 đề tài** · **32 báo cáo đã có trên GitHub (30 đề tài có báo cáo; gồm nghiên cứu bổ sung BCR cho P03 và bản P39-R2)** · **31 đề tài chưa có báo cáo tại đường dẫn này**.
+> **Ngày cập nhật:** 11/12/2026 (Asia/Ho_Chi_Minh) · **76 đề tài** · **32 báo cáo chuyên sâu (30 đề tài có báo cáo; gồm nghiên cứu bổ sung BCR cho P03 và bản P39-R2)** · **46 đề tài chưa có báo cáo riêng**, gồm 15 đề tài mới P62–P76.
 >
-> **Trạng thái biên soạn:** Bản tổng quan dựa trên danh mục P01–P61 và yêu cầu BodhiAtlas V1.4. **Đã đối chiếu sự tồn tại của tệp báo cáo và đường dẫn nội bộ với nhánh `main` ngày 25/11/2026**, nhưng chưa thẩm định lại toàn bộ phát hiện trong từng báo cáo; phần tóm tắt nhằm dẫn đường, không thay cho kết quả thực nghiệm. Mục chưa có báo cáo được ghi rõ thay vì tạo liên kết hỏng.
+> **Trạng thái biên soạn:** Chặng 1: mở rộng danh mục P01–P76, giữ nguyên các báo cáo cũ. Đã đối chiếu tệp hiện hữu với cây Git tại commit `99b020c7`. Các đề tài mới là ứng viên chờ thẩm định; chưa có báo cáo riêng hoặc kiểm thử. Xem [Rà soát khoảng trống và kế hoạch tám chặng](TECHNOLOGY_GAP_ANALYSIS_R2.md) và [Mẫu báo cáo tiếng Việt](REPORT_TEMPLATE.md). Chỉ gắn liên kết báo cáo khi file thực sự tồn tại.
 
 ## BodhiAtlas đang tìm lời giải cho điều gì?
 
@@ -17,7 +17,7 @@ BodhiAtlas không phải chỉ là “chat với PDF”. Đích đến là một
 - **Tìm và xác minh:** Chuỗi chữ/thuật ngữ/đoạn nào khớp, kiểu khớp gì, có mở lại đúng nguồn không?
 - **Phân tích và tích lũy:** Tác giả lập luận thế nào, có phản chứng không, nhận định nào đã được người nghiên cứu xác nhận?
 
-Một công cụ có thể bao phủ nhiều tầng; vì vậy **61 mục bên dưới không phải 61 thành phần phải cài**.
+Một công cụ có thể bao phủ nhiều tầng; vì vậy **76 đề tài bên dưới không phải 76 thành phần phải cài**.
 
 ## Chọn đọc theo vấn đề
 
@@ -32,6 +32,11 @@ Một công cụ có thể bao phủ nhiều tầng; vì vậy **61 mục bên d
 | Quản lý sách, tác giả, trích dẫn, xuất bản | P05 Zotero, P06 Calibre, P07 Islandora, P08 Omeka S, P10 InvenioRDM, P11 DSpace; **P57 book-memex** (thư viện eBook và reader) |
 | Thêm RAG, semantic search, Second Brain | P01 RAGFlow, P02 QMD, P04 LLM Wiki, P54 Open WebUI, **P56 Open Notebook** (workspace AI/nghiên cứu tùy chọn), [P59 Haystack (R2)](REPORT_59_HAYSTACK_R2.md) (điều phối workflow) |
 | Kiểm thử tìm đủ mọi vị trí, chất lượng xếp hạng và độ bao phủ | [P61 BEIR](REPORT_61_BEIR.md), P20 SQLite FTS5, P03 BCR; tách Track A (EXACT/G2) và Track B (ranked retrieval) |
+| Mở lại câu trích trên PDF/EPUB | P65–P68; P13, P34–P36 |
+| OCR nhẹ và OCR chữ Tạng | P63, P64; P17, P46 |
+| Tìm đầy đủ vị trí, chuẩn hóa đa ngữ | P69, P70; P20, P31, P32 |
+| Biên soạn từ điển theo từng nghĩa | P71–P73; P43 |
+| Kiểm thử tài liệu, nguồn gốc và lỗi biên | P74–P76; P60, P61 |
 
 ## Cách đọc bằng chứng trong các báo cáo
 
@@ -41,7 +46,7 @@ Một công cụ có thể bao phủ nhiều tầng; vì vậy **61 mục bên d
 - Đánh giá giấy phép riêng cho **mã nguồn, model và corpus/ảnh/bản dịch**. Repo mở không đồng nghĩa toàn bộ nội dung được phép tái phân phối.
 - Mỗi mục trong danh mục sau chỉ là **ứng viên/tài nguyên tham khảo**; chỉ chọn sau khi có kiểm thử với corpus BodhiAtlas.
 
-## Danh mục 61 đề tài
+## Danh mục 76 đề tài
 
 Các nhóm xếp theo **vai trò sử dụng**, không phải xếp hạng tốt–xấu. Một số mục là phương pháp/chuẩn hoặc bộ dữ liệu, không phải ứng dụng có thể cài độc lập.
 
@@ -91,6 +96,10 @@ Nhóm có thể giải quyết đồng thời nhiều chức năng. Cần phân 
 **Khuyến nghị:** `DEFER` runtime V1, ưu tiên A — direct Python + explicit ports và E — học pattern/test không thêm runtime. `TRIAL ONLY` cho orchestrator tùy chọn V2 sau khi direct baseline và hard gates đạt; chỉ chọn graph/Agent nếu workflow thực chứng minh giảm chi phí bảo trì và giữ nguyên quyền, provenance, kết quả và khả năng gỡ bỏ.  
 **Giới hạn và rủi ro:** BM25/top-K không phải exhaustive EXACT; Document.id, splitter offsets và AnswerBuilder không thay định danh ấn bản/file/revision, native locator hay G2 verifier. R2 chỉ ra LLM arguments có thể ưu tiên hơn Agent State, RRF gộp theo Document.id, wrapper Docling có thể mất custom config khi serialize và tải tokenizer; cần scope do host bind, identity-aware merge, allowlist, budget, telemetry off và deny-egress. TCO, quyền model/dependency và tương thích từng integration chưa nghiệm thu.  
 **Phạm vi chứng cứ:** 41 mục Evidence Ledger, C01–C15, H01–H12, TC01–TC15, R2-I01–I07 và R2-P0–P6. Fixture R1 có 24 đoạn, scanner trả 25/25 literal occurrences, mô hình top-K chỉ trả 10 trong 21 record khớp. Fixture R2 có direct/stdlib async trả đúng 3 span; lỗi một nhánh cho PARTIAL/2, năm negative oracle có kết quả đúng dự kiến. Đây là `TESTED-ISOLATED`, có cả mô hình giản lược theo code; **0 ca upstream/integration TESTED**. Không import Haystack/BCR, chưa chạy corpus thật, model hay benchmark chi phí. Script/log ở §13; không chứng nhận G1–G6.
+
+**P62 · [Source Library](https://github.com/Embassy-of-the-Free-Mind/sourcelibrary-v2)** · *Chưa có báo cáo riêng — chặng 2*  
+**Là gì:** Thư viện văn bản lịch sử, tiếp nhận ảnh trang, OCR và tra cứu.  
+**BodhiAtlas cần kiểm:** Học cách quản lý từng trang, trạng thái xử lý và kết nối AI; kiểm chứng nguồn độc lập, quyền và chi phí.
 
 ### 02. Quản lý thư viện, tư liệu và quy trình số hóa
 
@@ -176,7 +185,7 @@ Nhóm biến file thành văn bản cấu trúc. Thước đo là fidelity, th�
 
 **P46 · [Marker (datalab-to/marker)](https://github.com/datalab-to/marker)** · [Đọc báo cáo](REPORT_46_MARKER_DATALAB.md)  
 **Là gì:** Bộ chuyển đổi tài liệu thành Markdown/JSON/chunk cho tìm kiếm và AI.  
-**BodhiAtlas cần kiểm:** So với Docling/MinerU về độ trung thực chữ, cấu trúc và mức mất thông tin trang.
+**BodhiAtlas cần kiểm:** So với Docling/MinerU về độ trung thực chữ, cấu trúc và mức mất thông tin trang. Bản phát hành v2.2.1 (07/12/2026) đã được xác định; cần cập nhật P46-R2 ở chặng 2, giữ nguyên báo cáo cũ. Chưa nghiệm thu G1/G2.
 
 **P47 · [GROBID](https://github.com/grobidOrg/grobid)** · [Đọc báo cáo](REPORT_47_GROBID.md)  
 **Là gì:** Công cụ trích xuất cấu trúc bài nghiên cứu, metadata, trích dẫn và tài liệu tham khảo sang định dạng học thuật.  
@@ -205,6 +214,18 @@ Nhóm biến file thành văn bản cấu trúc. Thước đo là fidelity, th�
 **Phạm vi chứng cứ R2:** OCR-D/core v3.13.3 tại `c9272c82b2f4bf62ca7fa6773c00980a7b8e67b3`; 33 Evidence Ledger, C01–C15, H01–H12, TC01–TC16. Đọc schema PAGE 2019-07-15 và METS 1.12.1; tổng 12 lần gọi Tesseract local, 4 phép thử cô lập R1 và 1 suite R2 có 7 ca lỗi bị từ chối. Mẫu hai cột bị xen thứ tự khi OCR cả trang (34/106 lỗi codepoint sau chuẩn hóa); dùng vùng cắt thủ công đã biết giảm xuống 0/106 trên cùng mẫu. Không chứng minh phân vùng tự động OCR-D, EXACT raw hay hiệu quả trên corpus thật. Mã/log nằm trong §13.  
 **Giới hạn:** 0 lần chạy OCR-D upstream; chưa chạy XSD validator/dinglehopper, chưa có gold lịch sử được cấp quyền, kiểm chứng chữ trực tiếp trên ảnh, benchmark so sánh đầy đủ hoặc TCO. Quyền model/corpus và mâu thuẫn license processor cần giải quyết. Adapter thử nghiệm không phải parser PAGE đầy đủ. Không có nghiệm thu G1–G6. Xem thêm [P61 — BEIR](REPORT_61_BEIR.md) để tách QA ingest/OCR khỏi QA retrieval.
 
+**P63 · [Indra OCR](https://github.com/datalab-to/indra)** · *Chưa có báo cáo riêng — chặng 2*  
+**Là gì:** OCR và nhận diện bố cục nhẹ trên CPU.  
+**BodhiAtlas cần kiểm:** Đo độ chính xác từng hệ chữ, thông lượng, bộ nhớ và giấy phép model; so với Marker fast.
+
+**P64 · [BDRC Tibetan OCR](https://github.com/buda-base/tibetan-ocr-app)** · *Chưa có báo cáo riêng — chặng 2*  
+**Là gì:** Công cụ nhận dạng chữ Tạng chuyên ngành.  
+**BodhiAtlas cần kiểm:** Thử trang kinh Tạng in và scan; kiểm dấu, cụm âm tiết, thứ tự đọc và liên kết ảnh gốc.
+
+**P65 · [Trích xuất PDF trực tiếp](https://github.com/jsvine/pdfplumber)** · *Chưa có báo cáo riêng — chặng 3*  
+**Là gì:** pdfplumber, [pdftext](https://github.com/datalab-to/pdftext), [pypdfium2](https://github.com/pypdfium2-team/pypdfium2) cung cấp các đường lấy chữ, tọa độ hoặc dựng ảnh PDF.  
+**BodhiAtlas cần kiểm:** So P13 PyMuPDF và P46 Marker trên cùng file; kiểm từng ký tự, xoay trang, nhiều cột, tọa độ và giấy phép.
+
 ### 04. Tìm kiếm code-only và search engine
 
 Nhóm tạo chỉ mục, tìm ứng viên và tìm gần đúng. Cần thêm bộ xác minh nguyên văn độc lập với engine.
@@ -229,6 +250,13 @@ Nhóm tạo chỉ mục, tìm ứng viên và tìm gần đúng. Cần thêm b�
 **Là gì:** Search engine thiết kế để tìm nhanh với bộ lọc và typo tolerance.  
 **BodhiAtlas cần kiểm:** So sánh cùng Meilisearch/OpenSearch; không suy từ tốc độ UI sang khả năng xác minh trích dẫn.
 
+**P69 · [Thuật toán tìm đầy đủ mọi vị trí](https://github.com/BurntSushi/aho-corasick)** · *Chưa có báo cáo riêng — chặng 4*  
+**Là gì:** Quét chuỗi trực tiếp và Aho-Corasick cho nhiều mẫu tìm kiếm.  
+**BodhiAtlas cần kiểm:** So với P20 và BCR; tìm cả vị trí chồng lấn, xuyên ranh giới đoạn hợp lệ, ánh xạ về nguồn; không giới hạn top-K.
+
+**P70 · [Unicode ICU](https://github.com/unicode-org/icu)** · *Chưa có báo cáo riêng — chặng 4*  
+**Là gì:** Thư viện xử lý Unicode và văn bản đa ngữ.  
+**BodhiAtlas cần kiểm:** Kiểm dấu tiếng Việt, Pāli, Sanskrit, Hán và Tạng; giữ nguyên văn và ánh xạ từ chỉ mục chuẩn hóa về nguồn.
 
 ### 05. Corpus, từ điển và tài nguyên Phật học
 
@@ -280,6 +308,17 @@ Nhóm cung cấp dữ liệu và quan hệ đã có. “Có văn bản điện t
 **Là gì:** Dự án tiền nhiệm nghiên cứu các đoạn song hành/tái sử dụng trong văn bản Phật học.  
 **BodhiAtlas cần kiểm:** Đáng học phương pháp và dữ liệu lịch sử; cần phân biệt legacy với hệ sinh thái kế nhiệm.
 
+**P71 · [Lexonomy và SIL FieldWorks](https://github.com/lexicalcomputing/lexonomy)** · *Chưa có báo cáo riêng — chặng 5*  
+**Là gì:** Công cụ biên tập từ điển; đối chứng [SIL FieldWorks](https://software.sil.org/fieldworks/).  
+**BodhiAtlas cần kiểm:** Kiểm quản lý từng nghĩa, ví dụ, dẫn chứng, duyệt sửa và xuất dữ liệu; cân nhắc dùng thành phần thay vì cả nền tảng.
+
+**P72 · [TEI Lex-0 và OntoLex-Lemon](https://github.com/BCDH/tei-lex-0)** · *Chưa có báo cáo riêng — chặng 5*  
+**Là gì:** Chuẩn dữ liệu từ điển; tham chiếu [OntoLex-Lemon](https://www.w3.org/2016/05/ontolex/).  
+**BodhiAtlas cần kiểm:** Mô hình hóa mục từ, dạng từ, nghĩa, quan hệ dịch thuật có điều kiện; không bắt buộc dùng cơ sở dữ liệu đồ thị.
+
+**P73 · [Cologne Sanskrit Dictionaries và C-SALT](https://github.com/sanskrit-lexicon/csl-orig)** · *Chưa có báo cáo riêng — chặng 5*  
+**Là gì:** Nguồn từ điển Sanskrit; khảo sát thêm [C-SALT](https://github.com/cceh/c-salt_sanskrit_data).  
+**BodhiAtlas cần kiểm:** Kiểm quyền từng bộ dữ liệu, ấn bản, mục từ, dấu phụ và vị trí dẫn chứng; bổ sung cho P43.
 
 ### 06. Ngôn ngữ, phê bình văn bản và định vị học thuật
 
@@ -321,6 +360,17 @@ Nhóm chuẩn/công cụ chuyên biệt cho chuyển tự, dị bản, ghi chú 
 **Là gì:** Nền tảng gắn nhãn corpus và xét duyệt annotation với người tham gia.  
 **BodhiAtlas cần kiểm:** Tạo bộ gold set về nghĩa thuật ngữ, quan hệ và chứng cứ; có thể cần ở giai đoạn học thuật.
 
+**P66 · [PDF.js](https://github.com/mozilla/pdf.js)** · *Chưa có báo cáo riêng — chặng 3*  
+**Là gì:** Trình xem PDF trên trình duyệt.  
+**BodhiAtlas cần kiểm:** Mở đúng file/trang, đánh dấu đúng vùng, xử lý trang xoay và phân biệt trang PDF với số trang in.
+
+**P67 · [Readium Web và Foliate-js](https://github.com/readium/web)** · *Chưa có báo cáo riêng — chặng 3*  
+**Là gì:** Trình đọc EPUB; đối chứng [Foliate-js](https://github.com/johnfactotum/foliate-js).  
+**BodhiAtlas cần kiểm:** Kiểm vị trí EPUB khi đổi cách hiển thị và khi đổi phiên bản; so với chuẩn P36.
+
+**P68 · [Hypothesis Client và Web Annotation](https://github.com/hypothesis/client)** · *Chưa có báo cáo riêng — chặng 3*  
+**Là gì:** Ghi chú, đánh dấu câu trích; tham chiếu [chuẩn Web Annotation](https://www.w3.org/TR/annotation-model/).  
+**BodhiAtlas cần kiểm:** Kiểm câu lặp, vị trí đổi và gắn nhầm; không biến định vị gần đúng thành chứng cứ xác minh.
 
 ### 07. Hạ tầng lưu trữ và kết nối AI
 
@@ -334,6 +384,10 @@ Nhóm triển khai bảo toàn file gốc và mở API/MCP; không phải bộ m
 **Là gì:** Chuẩn kết nối công cụ và ngữ cảnh cho các AI client.  
 **BodhiAtlas cần kiểm:** Kết nối cùng kho tra cứu cho nhiều AI; cần chặn truy cập vượt quyền và không lẫn quyền đọc file.
 
+**P75 · [W3C PROV-O](https://www.w3.org/TR/prov-o/)** · *Chưa có báo cáo riêng — chặng 6*  
+**Là gì:** Chuẩn mô tả nguồn gốc dữ liệu và hoạt động tạo dữ liệu dẫn xuất.  
+**BodhiAtlas cần kiểm:** Học cách lưu file, phiên bản trích xuất, người/tiến trình kiểm tra và lịch sử chứng cứ bằng mô hình đơn giản.
+
 ---
 
 ### 08. Kiểm thử chất lượng truy xuất và benchmark (QA)
@@ -342,7 +396,15 @@ Nhóm triển khai bảo toàn file gốc và mở API/MCP; không phải bộ m
 **Là gì:** Bộ công cụ benchmark Information Retrieval dành cho nghiên cứu/dev/QA, có định dạng corpus/query/qrels, đánh giá kết quả xếp hạng và xuất run; không phải search engine production.  
 **Giá trị với BodhiAtlas:** Tiếp thu phương pháp E ngay, kết hợp phương án D — harness nhỏ Python/SQLite cho **Track A** (mọi occurrence/offset, coverage, đúng file/ấn bản, kiểm chứng nguồn độc lập G2); **Track B** đánh giá ranked retrieval bằng qrels và metric IR. Chỉ so sánh C (backend nhẹ) với B (BEIR evaluator-only) khi có nhu cầu ranked discovery và đã kiểm parity/chi phí.  
 **Khuyến nghị:** `DEFER` dependency BEIR trong V1; không fork, không mặc định cài full suite. Tách recall theo tài liệu khỏi recall theo vị trí; không coi nDCG/MRR hoặc relevance là chứng cứ đã VERIFIED.  
-**Giới hạn quan trọng:** Snapshot BEIR `ef83d29307061c65d04b035b4f4e7c18bd8374af`, tag v2.2.0. Báo cáo nhận diện rủi ro thiếu query trong mẫu số, loader ghi đè ID, mặc định loại self-ID và thay đổi run, dependency và quyền dữ liệu/model. Có 32 mục Evidence Ledger, C01–C15, H01–H12, 5 phương án, TC01–TC16; 4 PASS cô lập trong phạm vi fixture, 4 partial và 1 phản ví dụ; **0 ca upstream/integration TESTED**. Script và log nằm trong §13; chưa có benchmark domain, native parity, gold Phật học được duyệt hay số đo TCO. Không chứng nhận G1–G6.  
+**Giới hạn quan trọng:** Snapshot BEIR `ef83d29307061c65d04b035b4f4e7c18bd8374af`, tag v2.2.0. Báo cáo nhận diện rủi ro thiếu query trong mẫu số, loader ghi đè ID, mặc định loại self-ID và thay đổi run, dependency và quyền dữ liệu/model. Có 32 mục Evidence Ledger, C01–C15, H01–H12, 5 phương án, TC01–TC16; 4 PASS cô lập trong phạm vi fixture, 4 partial và 1 phản ví dụ; **0 ca upstream/integration TESTED**. Script và log nằm trong §13; chưa có benchmark domain, native parity, gold Phật học được duyệt hay số đo TCO. Không chứng nhận G1–G6.
+
+**P74 · [Các bộ kiểm thử đối chứng tài liệu](https://github.com/datalab-to/omni_parse_bench)** · *Chưa có báo cáo riêng — chặng 6*  
+**Là gì:** OmniParseBench, [OmniDocBench](https://github.com/opendatalab/OmniDocBench), [OHR-Bench](https://github.com/opendatalab/OHR-Bench).  
+**BodhiAtlas cần kiểm:** Học phương pháp đo chữ, bố cục, thiếu nội dung và ảnh hưởng OCR đến tìm kiếm; xây bộ trang Phật học có đáp án chuẩn.
+
+**P76 · [Hypothesis — kiểm thử theo thuộc tính](https://github.com/HypothesisWorks/hypothesis)** · *Chưa có báo cáo riêng — chặng 6*  
+**Là gì:** Thư viện sinh dữ liệu thử để kiểm tra các tính chất bắt buộc của chương trình.  
+**BodhiAtlas cần kiểm:** Thử Unicode, vị trí chồng lấn, thiếu trang, thay phiên bản và điều kiện từ chối xác minh; không nhầm với P68.
 
 ---
 
@@ -356,14 +418,7 @@ Nhóm triển khai bảo toàn file gốc và mở API/MCP; không phải bộ m
 
 ## Các khoảng trống cần tiếp tục kiểm tra
 
-Danh mục hiện tại có nhiều ứng viên OCR/search/corpus. Hai hướng dưới đây là **đề xuất khảo sát ngoài danh mục 61 đề tài hiện tại**, chưa phải báo cáo đã hoàn tất và chưa phải quyết định lựa chọn:
-
-| Công nghệ | Khoảng trống nó giúp xem xét | Ưu tiên khảo sát |
-|---|---|---|
-| [PDF.js](https://github.com/mozilla/pdf.js) | Viewer PDF trong browser, mở trang và đánh dấu câu trích trên bản gốc | Rất cao |
-| [Readium Web](https://github.com/readium/web) | Bộ công cụ trình đọc EPUB trên web, cần kiểm tra locator/CFI | Rất cao |
-
-**Lưu ý:** Haystack đã có [nghiên cứu P59 (R2)](REPORT_59_HAYSTACK_R2.md) trong nhóm 01; Unstructured đã có [nghiên cứu P58 (R2)](REPORT_58_UNSTRUCTURED.md) trong nhóm 03; OCR-D đã có [nghiên cứu P60 (R2)](REPORT_60_OCR_D.md) trong nhóm 03; BEIR đã có [nghiên cứu P61](REPORT_61_BEIR.md) trong nhóm 08. Benchmark truy xuất không thay thế bộ câu trích chuẩn riêng của BodhiAtlas; một hệ thống đứng đầu benchmark vẫn có thể trả sai vị trí/trang.
+15 đề tài P62–P76 đã được bổ sung vào danh mục, không còn là danh sách ngoài danh mục. Xem [báo cáo rà soát R2](TECHNOLOGY_GAP_ANALYSIS_R2.md) để biết lý do, câu hỏi kiểm thử, tên file dự kiến và kế hoạch tám chặng. RapidFuzz, Botok và Indic Transliteration đã được nhắc trong báo cáo BCR; cần kiểm thử hoặc mở rộng nghiên cứu hiện hữu thay vì tạo đề tài trùng. P13, P17, P26–P29 và P31–P33 vẫn cần khảo sát sâu. Các chuẩn và bộ kiểm thử mới không thay thế dữ liệu chuẩn Phật học hoặc cổng xác minh nguồn độc lập.
 
 ## Quản trị tài liệu
 
